@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SYNERGY OF KWS 3 | สภานักเรียน</title>
+  <meta name="description" content="ดวงดาวแห่งความฝัน — SYNERGY OF KWS 3 สภานักเรียน">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ★ STARFIELD CANVAS (fixed background) -->
+<canvas id="starCanvas"></canvas>
+
+<!-- ═══════════════════ NAVBAR ═══════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <div class="logo-icon">
+        <i class="fas fa-star"></i>
+      </div>
+      <div class="logo-text">
+        <span class="logo-main">KWS</span>
+        <span class="logo-sub">Student Council</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">หน้าแรก</a></li>
+      <li><a href="#news" class="nav-link">ข่าวสาร</a></li>
+      <li><a href="#evoice" class="nav-link">
+        <span class="nav-live">Live</span> E-Voice
+      </a></li>
+      <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+      <li><a href="#courses" class="nav-link">Course Online</a></li>
+      <li><a href="#calendar" class="nav-link">ปฏิทิน</a></li>
+      <li><a href="#about" class="nav-link">เกี่ยวกับเรา</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="เมนู">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<section class="hero" id="home">
+  <!-- Nebula clouds -->
+  <div class="nebula nebula-1"></div>
+  <div class="nebula nebula-2"></div>
+  <div class="nebula nebula-3"></div>
+  <div class="nebula nebula-4"></div>
+
+  <div class="hero-inner container">
+    <!-- LEFT: Title + Info -->
+    <div class="hero-text" data-aos="fade-right" data-aos-duration="1000">
+      <div class="hero-badge">
+        <span class="badge-pulse"></span>
+        ดวงดาวแห่งความฝัน &nbsp;✨&nbsp; ปีการศึกษา 2568
+      </div>
+
+      <!-- SYNERGY OF KWS 3 Title -->
+      <div class="synergy-title">
+        <span class="syn-synergy">SYNERGY</span>
+        <span class="syn-of">OF</span>
+        <div class="syn-kws-row">
+          <span class="syn-kws">KWS</span>
+          <span class="syn-num">3</span>
+        </div>
+      </div>
+
+      <p class="hero-tagline">ก้าวไปด้วยกัน &nbsp;·&nbsp; สู่อนาคตที่สดใส</p>
+      <p class="hero-desc">
+        สภานักเรียนที่ขับเคลื่อนด้วยพลังของนักเรียนทุกคน<br>
+        ร่วมโหวต ส่งข้อเสนอแนะ และสร้างอนาคตในแบบของเรา
+      </p>
+
+      <div class="hero-btns">
+        <a href="#evoice" class="btn btn-star btn-lg">
+          <i class="fas fa-vote-yea"></i> ร่วมโหวตเดี๋ยวนี้
+        </a>
+        <a href="#calendar" class="btn btn-glass btn-lg">
+          <i class="fas fa-calendar-alt"></i> ดูปฏิทินกิจกรรม
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num" data-target="0">0</div>
+          <div class="stat-lbl">นักเรียน</div>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat">
+          <div class="stat-num" data-target="0">0</div>
+          <div class="stat-lbl">กิจกรรมปีนี้</div>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat">
+          <div class="stat-num" data-target="0">0</div>
+          <div class="stat-lbl">โหวตแล้ว</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Poster Image -->
+    <div class="hero-poster" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+      <div class="poster-wrapper">
+        <div class="poster-aurora"></div>
+        <div class="poster-ring"></div>
+        <img src="Promote.jpg" alt="SYNERGY OF KWS 3" class="poster-img">
+        <div class="poster-sparkles" id="posterSparkles"></div>
+      </div>
+      <div class="poster-caption">
+        <i class="fas fa-star-of-life"></i>
+        SYNERGY TODAY &nbsp;·&nbsp; SUCCESS TOMORROW
+        <i class="fas fa-star-of-life"></i>
+      </div>
+    </div>
+  </div>
+
+  <a href="#news" class="hero-scroll-hint" aria-label="เลื่อนลง">
+    <i class="fas fa-chevron-down"></i>
+  </a>
+</section>
+
+<!-- ═══════════════════ NEWS ═══════════════════ -->
+<section class="section" id="news">
+  <div class="container">
+    <div class="section-hd" data-aos="fade-up">
+      <div class="section-tag"><i class="fas fa-satellite"></i> มัลติมีเดีย</div>
+      <h2>กระดานข่าวสาร</h2>
+      <p>อัปเดตกิจกรรมสุดปัง พร้อมภาพและวิดีโอไฮไลท์</p>
+    </div>
+
+    <div class="swiper featured-swiper" data-aos="fade-up" data-aos-delay="100">
+      <div class="swiper-wrapper" id="featuredSlides"></div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+
+    <div class="filter-bar" data-aos="fade-up">
+      <button class="filter-btn active" data-cat="all">ทั้งหมด</button>
+      <button class="filter-btn" data-cat="activity">กิจกรรม</button>
+      <button class="filter-btn" data-cat="academic">วิชาการ</button>
+      <button class="filter-btn" data-cat="sport">กีฬา</button>
+      <button class="filter-btn" data-cat="art">ศิลปะ</button>
+    </div>
+
+    <div class="news-grid" id="newsGrid" data-aos="fade-up"></div>
+
+    <div class="gallery-wrap" data-aos="fade-up">
+      <h3 class="gallery-hd"><i class="fas fa-images"></i> คลังภาพกิจกรรม</h3>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox">
+    <div class="lb-overlay" id="lbOverlay"></div>
+    <div class="lb-box">
+      <button class="lb-close" id="lbClose"><i class="fas fa-times"></i></button>
+      <button class="lb-nav lb-prev" id="lbPrev"><i class="fas fa-chevron-left"></i></button>
+      <button class="lb-nav lb-next" id="lbNext"><i class="fas fa-chevron-right"></i></button>
+      <img id="lbImg" src="" alt="">
+      <div class="lb-caption" id="lbCaption"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ E-VOICE ═══════════════════ -->
+<section class="section section-dark" id="evoice">
+  <div class="container">
+    <div class="section-hd" data-aos="fade-up">
+      <div class="section-tag accent"><i class="fas fa-microphone-alt"></i> E-Voice</div>
+      <h2>ระบบโพลและรับฟังเสียง</h2>
+      <p>โหวตได้เลย — เสียงทุกคะแนนมีความหมายต่อสภานักเรียน</p>
+    </div>
+
+    <div class="evoice-grid">
+      <div class="polls-wrap" data-aos="fade-right">
+        <div class="polls-hd">
+          <h3><i class="fas fa-poll-h"></i> โพลที่กำลังเปิด</h3>
+          <div class="live-chip">
+            <span class="live-dot"></span> กำลังรับโหวต
+          </div>
+        </div>
+        <div id="pollsList"></div>
+      </div>
+
+      <div class="suggestion-wrap" data-aos="fade-left">
+        <div class="suggestion-hd">
+          <h3><i class="fas fa-comment-dots"></i> ส่งข้อเสนอแนะ</h3>
+        </div>
+        <form id="suggForm" class="sugg-form" novalidate>
+          <div class="form-row">
+            <label>หัวข้อ <span class="req">*</span></label>
+            <input type="text" id="suggTitle" placeholder="เช่น เรื่องโรงอาหาร, ห้องน้ำ..." required>
+          </div>
+          <div class="form-row">
+            <label>ประเภท</label>
+            <select id="suggCat">
+              <option value="general">ทั่วไป</option>
+              <option value="facility">สิ่งอำนวยความสะดวก</option>
+              <option value="academic">วิชาการ</option>
+              <option value="activity">กิจกรรม</option>
+              <option value="safety">ความปลอดภัย</option>
+              <option value="food">อาหาร</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label>รายละเอียด <span class="req">*</span></label>
+            <textarea id="suggDetail" rows="4" placeholder="อธิบายข้อเสนอแนะ เพื่อให้สภานักเรียนนำไปปรับปรุง..." required></textarea>
+          </div>
+          <div class="form-row">
+            <label>ชื่อ (ไม่บังคับ)</label>
+            <input type="text" id="suggName" placeholder="ไม่ระบุชื่อก็ได้">
+          </div>
+          <button type="submit" class="btn btn-star btn-full">
+            <i class="fas fa-paper-plane"></i> ส่งข้อเสนอแนะ
+          </button>
+        </form>
+        <div class="sugg-recent">
+          <h4><i class="fas fa-history"></i> ข้อเสนอแนะล่าสุด</h4>
+          <div id="recentSugg"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ PORTFOLIO FROM SENIOR ═══════════════════ -->
+<section class="section" id="portfolio">
+  <div class="container">
+    <div class="section-hd" data-aos="fade-up">
+      <div class="section-tag"><i class="fas fa-folder-open"></i> Portfolio</div>
+      <h2>Portfolio from Senior</h2>
+      <p>รวม Portfolio จากรุ่นพี่ KWS — แรงบันดาลใจสำหรับน้องๆ ทุกคน</p>
+    </div>
+
+    <!-- Filter -->
+    <div class="filter-row" data-aos="fade-up">
+      <button class="filter-btn active" data-pf="all">ทั้งหมด</button>
+      <button class="filter-btn" data-pf="science">วิทย์-คณิต</button>
+      <button class="filter-btn" data-pf="arts">ศิลป์</button>
+      <button class="filter-btn" data-pf="lang">ภาษา</button>
+      <button class="filter-btn" data-pf="sport">กีฬา</button>
+    </div>
+
+    <div class="portfolio-grid" id="portfolioGrid" data-aos="fade-up"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════ COURSE ONLINE ═══════════════════ -->
+<section class="section section-dark" id="courses">
+  <div class="container">
+    <div class="section-hd" data-aos="fade-up">
+      <div class="section-tag"><i class="fas fa-play-circle"></i> Course Online</div>
+      <h2>บทเรียนออนไลน์</h2>
+      <p>คอร์สเรียนฟรีจากรุ่นพี่และคณาจารย์ KWS — เรียนได้ทุกที่ ทุกเวลา</p>
+    </div>
+
+    <div class="course-grid" id="courseGrid" data-aos="fade-up"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════ CALENDAR ═══════════════════ -->
+<section class="section" id="calendar">
+  <div class="container">
+    <div class="section-hd" data-aos="fade-up">
+      <div class="section-tag"><i class="fas fa-satellite-dish"></i> ปฏิทิน</div>
+      <h2>ปฏิทินกิจกรรมอัจฉริยะ</h2>
+      <p>วันสำคัญและกิจกรรมโรงเรียน พร้อมดาวน์โหลดลงปฏิทินมือถือ</p>
+    </div>
+
+    <div class="cal-layout" data-aos="fade-up">
+      <div class="cal-widget">
+        <div class="cal-header">
+          <button class="cal-nav-btn" id="calPrev"><i class="fas fa-chevron-left"></i></button>
+          <h3 id="calTitle"></h3>
+          <button class="cal-nav-btn" id="calNext"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="cal-days-hd">
+          <span>อา</span><span>จ</span><span>อ</span><span>พ</span><span>พฤ</span><span>ศ</span><span>ส</span>
+        </div>
+        <div class="cal-grid" id="calGrid"></div>
+        <div class="cal-legend">
+          <span class="legend-item"><span class="leg-dot today-dot"></span>วันนี้</span>
+          <span class="legend-item"><span class="leg-dot event-dot"></span>มีกิจกรรม</span>
+          <span class="legend-item"><span class="leg-dot holiday-dot"></span>วันหยุด</span>
+        </div>
+        <button class="btn btn-glass btn-full mt-1" id="downloadCal">
+          <i class="fas fa-download"></i> ดาวน์โหลดปฏิทิน (.ics)
+        </button>
+      </div>
+      <div class="events-panel">
+        <h3><i class="fas fa-rocket"></i> กิจกรรมที่กำลังจะมาถึง</h3>
+        <div id="upcomingEvents"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="eventModal">
+    <div class="modal-bg" id="modalBg"></div>
+    <div class="modal-card">
+      <button class="modal-x" id="modalClose"><i class="fas fa-times"></i></button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ ABOUT ═══════════════════ -->
+<section class="section section-dark" id="about">
+  <div class="container">
+    <div class="section-hd" data-aos="fade-up">
+      <div class="section-tag"><i class="fas fa-users"></i> เกี่ยวกับเรา</div>
+      <h2>คณะสภานักเรียน KWS</h2>
+      <p>ตัวแทนนักเรียนที่พร้อมทำงานเพื่อทุกคน</p>
+    </div>
+
+    <!-- KWS Synergy Banner -->
+    <div class="synergy-banner" data-aos="fade-up">
+      <div class="synergy-banner-bg"></div>
+      <div class="synergy-banner-content">
+        <div class="sb-title">
+          <span>SYNERGY</span>
+          <span class="sb-of">OF</span>
+          <span class="sb-kws">KWS <strong>3</strong></span>
+        </div>
+        <p>ดวงดาวแห่งความฝัน — ก้าวไปด้วยกัน สู่อนาคตที่สดใส</p>
+        <div class="sb-quote">"SYNERGY TODAY, SUCCESS TOMORROW"</div>
+      </div>
+      <img src="Promote.jpg" alt="Synergy of KWS 3" class="sb-poster">
+    </div>
+
+    <div class="mvv-grid" data-aos="fade-up">
+      <div class="mvv-card">
+        <div class="mvv-icon purple"><i class="fas fa-bullseye"></i></div>
+        <h3>พันธกิจ</h3>
+        <p>เป็นตัวแทนเสียงของนักเรียนทุกคน สร้างสรรค์กิจกรรมที่มีคุณค่า และพัฒนาโรงเรียนสู่มาตรฐานสากล</p>
+      </div>
+      <div class="mvv-card">
+        <div class="mvv-icon cyan"><i class="fas fa-eye"></i></div>
+        <h3>วิสัยทัศน์</h3>
+        <p>สภานักเรียนที่โปร่งใส มีส่วนร่วม และขับเคลื่อนด้วยพลัง Synergy ของนักเรียนทุกคน</p>
+      </div>
+      <div class="mvv-card">
+        <div class="mvv-icon gold"><i class="fas fa-star"></i></div>
+        <h3>ค่านิยม</h3>
+        <p>ซื่อสัตย์ ร่วมมือ สร้างสรรค์ และรับผิดชอบต่อส่วนรวม ดั่งดวงดาวที่ส่องสว่างทุกคืน</p>
+      </div>
+    </div>
+
+    <!-- Departments -->
+    <div class="dept-section" data-aos="fade-up">
+      <h3 class="members-hd"><i class="fas fa-layer-group" style="color:var(--gold);margin-right:10px"></i>ฝ่ายต่างๆ ในสภานักเรียน</h3>
+      <div class="dept-grid" id="deptGrid"></div>
+    </div>
+
+    <div class="members-section" data-aos="fade-up">
+      <h3 class="members-hd">คณะกรรมการสภานักเรียน KWS ปีการศึกษา 2568</h3>
+      <div class="members-grid" id="membersGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ★ DEPARTMENT DETAIL OVERLAY -->
+<div class="dept-detail" id="deptDetail">
+  <div class="dd-bg-orb dd-orb-1"></div>
+  <div class="dd-bg-orb dd-orb-2"></div>
+
+  <button class="md-back" id="ddBack">
+    <i class="fas fa-chevron-left"></i><span>กลับ</span>
+  </button>
+
+  <div class="dd-wrap">
+    <!-- Header -->
+    <div class="dd-header">
+      <div class="dd-icon-wrap" id="ddIconWrap">
+        <i class="fas fa-star" id="ddIcon"></i>
+      </div>
+      <div class="dd-header-text">
+        <div class="dd-tag" id="ddTag">ฝ่าย</div>
+        <h1 class="dd-name" id="ddName"></h1>
+        <blockquote class="dd-slogan" id="ddSlogan"></blockquote>
+        <p class="dd-desc" id="ddDesc"></p>
+      </div>
+    </div>
+
+    <!-- Policies -->
+    <div class="dd-section-title"><i class="fas fa-scroll"></i> นโยบายของฝ่าย</div>
+    <div class="dd-policies" id="ddPolicies"></div>
+
+    <!-- Members -->
+    <div class="dd-section-title" style="margin-top:48px"><i class="fas fa-users"></i> สมาชิกในฝ่าย</div>
+    <div class="dd-members" id="ddMembers"></div>
+  </div>
+</div>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer class="footer">
+  <div class="footer-stars"></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-icon sm"><i class="fas fa-star"></i></div>
+          <span>KWS Student Council</span>
+        </div>
+        <p>SYNERGY OF KWS 3 — ดวงดาวแห่งความฝัน<br>ก้าวไปด้วยกัน สู่อนาคตที่สดใส</p>
+        <div class="social-row">
+          <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="https://www.instagram.com/the_synergyofkws?igsh=MXp1NWhlajdzNHk5" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-btn" aria-label="LINE"><i class="fab fa-line"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>ลิงก์ด่วน</h4>
+        <ul>
+          <li><a href="#home">หน้าแรก</a></li>
+          <li><a href="#news">ข่าวสาร</a></li>
+          <li><a href="#evoice">E-Voice</a></li>
+          <li><a href="#calendar">ปฏิทิน</a></li>
+          <li><a href="#about">เกี่ยวกับเรา</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>ติดต่อสภานักเรียน KWS</h4>
+        <div class="contact-row"><i class="fas fa-envelope"></i><span>council@kws.ac.th</span></div>
+        <div class="contact-row"><i class="fas fa-map-marker-alt"></i><span>ห้องสภานักเรียน อาคาร 3 ชั้น 2</span></div>
+        <div class="contact-row"><i class="fas fa-clock"></i><span>จ–ศ เวลา 08:00–16:30 น.</span></div>
+        <div class="contact-row"><i class="fab fa-line"></i><span>@kwscouncil</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2568 สภานักเรียน KWS · SYNERGY OF KWS 3</p>
+      <p>✦ SYNERGY TODAY · SUCCESS TOMORROW ✦</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ★ SPACESHIP TRANSITION -->
+<div class="spt-overlay" id="sptOverlay">
+  <div class="spt-fire-cover" id="sptFireCover"></div>
+  <div class="spt-lines" id="sptLines"></div>
+  <div class="spt-ship" id="sptShip">
+    <svg class="spt-svg" viewBox="0 0 220 110" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="eng1" cx="0%" cy="50%" r="100%">
+          <stop offset="0%" stop-color="#fff" stop-opacity="1"/>
+          <stop offset="35%" stop-color="#fde68a" stop-opacity="0.95"/>
+          <stop offset="65%" stop-color="#f97316" stop-opacity="0.7"/>
+          <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+        </radialGradient>
+        <filter id="shipGlow" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation="2.5" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+      <!-- Engine fire -->
+      <ellipse cx="32" cy="56" rx="28" ry="11" fill="url(#eng1)"/>
+      <ellipse cx="22" cy="56" rx="17" ry="7" fill="#fde68a" opacity="0.85"/>
+      <ellipse cx="13" cy="56" rx="10" ry="4" fill="white" opacity="0.95"/>
+      <!-- Top fin -->
+      <path d="M82 38 L60 6 L74 36 Z" fill="#4c1d95"/>
+      <path d="M82 38 L67 10 L74 36 Z" fill="#6d28d9" opacity="0.55"/>
+      <!-- Bottom fin -->
+      <path d="M82 74 L60 106 L74 76 Z" fill="#4c1d95"/>
+      <path d="M82 74 L67 102 L74 76 Z" fill="#6d28d9" opacity="0.55"/>
+      <!-- Main body -->
+      <ellipse cx="130" cy="56" rx="82" ry="27" fill="#6d28d9"/>
+      <!-- Body sheen top -->
+      <ellipse cx="130" cy="42" rx="74" ry="9" fill="#8b5cf6" opacity="0.45"/>
+      <!-- Body mid stripe -->
+      <path d="M56 56 Q105 49 212 56" stroke="#a78bfa" stroke-width="2" fill="none" opacity="0.3"/>
+      <!-- Gold trim -->
+      <path d="M62 63 Q135 60 210 63" stroke="#fbbf24" stroke-width="1.5" fill="none" opacity="0.28"/>
+      <!-- Porthole 1 -->
+      <circle cx="107" cy="50" r="9" fill="#0c2340"/>
+      <circle cx="107" cy="50" r="7" fill="#0ea5e9" opacity="0.4"/>
+      <circle cx="107" cy="50" r="3.5" fill="#bae6fd" opacity="0.65"/>
+      <circle cx="109" cy="48" r="1.5" fill="white" opacity="0.8"/>
+      <!-- Porthole 2 -->
+      <circle cx="134" cy="50" r="7" fill="#0c2340"/>
+      <circle cx="134" cy="50" r="5" fill="#0ea5e9" opacity="0.35"/>
+      <circle cx="134" cy="50" r="2.5" fill="#bae6fd" opacity="0.6"/>
+      <circle cx="136" cy="48" r="1" fill="white" opacity="0.7"/>
+      <!-- Cockpit dome -->
+      <ellipse cx="180" cy="54" rx="31" ry="23" fill="#0c2340"/>
+      <ellipse cx="182" cy="51" rx="22" ry="16" fill="#38bdf8" opacity="0.28"/>
+      <ellipse cx="185" cy="47" rx="13" ry="10" fill="#bae6fd" opacity="0.5"/>
+      <ellipse cx="188" cy="44" rx="6" ry="5" fill="white" opacity="0.72"/>
+      <!-- Cute face -->
+      <circle cx="183" cy="54" r="2" fill="#93c5fd" opacity="0.85"/>
+      <circle cx="190" cy="54" r="2" fill="#93c5fd" opacity="0.85"/>
+      <path d="M183 59 Q186.5 62 190 59" stroke="#93c5fd" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <!-- Antenna -->
+      <line x1="167" y1="31" x2="172" y2="14" stroke="#c4b5fd" stroke-width="1.8"/>
+      <circle cx="172" cy="12" r="4.5" fill="#fbbf24" filter="url(#shipGlow)"/>
+      <circle cx="172" cy="12" r="2.5" fill="white" opacity="0.75"/>
+      <!-- Star accents -->
+      <circle cx="212" cy="33" r="2.2" fill="#fbbf24" opacity="0.9"/>
+      <circle cx="216" cy="74" r="1.5" fill="#a78bfa" opacity="0.8"/>
+      <circle cx="208" cy="24" r="1.2" fill="white" opacity="0.75"/>
+    </svg>
+    <div class="spt-particles">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+</div>
+
+<!-- ★ MEMBER DETAIL FULL-SCREEN OVERLAY -->
+<div class="member-detail" id="memberDetail">
+  <div class="md-neb md-neb-1"></div>
+  <div class="md-neb md-neb-2"></div>
+
+  <button class="md-back" id="mdBack">
+    <i class="fas fa-chevron-left"></i>
+    <span>กลับ</span>
+  </button>
+
+  <div class="md-wrap">
+    <!-- Left: Avatar + Identity -->
+    <div class="md-left">
+      <div class="md-avatar-wrap">
+        <div class="md-orbit md-orbit-1"></div>
+        <div class="md-orbit md-orbit-2"></div>
+        <div class="md-avatar-inner" id="mdAvatar"></div>
+      </div>
+      <div class="md-role-chip" id="mdRole"></div>
+      <h2 class="md-name" id="mdName"></h2>
+      <div class="md-class-tag" id="mdClass"></div>
+      <blockquote class="md-quote" id="mdQuote"></blockquote>
+    </div>
+
+    <!-- Right: Bio + Stats + Projects -->
+    <div class="md-right">
+      <div class="md-bio-text" id="mdBio"></div>
+      <div class="md-stats-row" id="mdStats"></div>
+      <div class="md-section-title">
+        <i class="fas fa-rocket"></i> โครงการที่รับผิดชอบ
+      </div>
+      <div class="md-project-tags" id="mdTags"></div>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
